@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FORMA® — studio architektoniczne
 
-## Getting Started
+Polskojęzyczne portfolio fikcyjnego studia. Zawiera sześć realizacji, podstrony studia, usług i procesu oraz formularz kontaktowy. Dane katalogu znajdują się w `src/data/projects.ts`. Wybór filtra jest zapisywany w parametrze `typ` adresu katalogu.
 
-First, run the development server:
+## Uruchomienie lokalne
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Otwórz [localhost:3000](http://localhost:3000). Wersję produkcyjną uruchomisz poleceniami `npm run build` i `npm start`. Formularz korzysta z endpointu Next.js i wymaga uruchomienia aplikacji na serwerze.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Formularz kontaktowy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Utwórz plik `.env.local` na podstawie `.env.example`. Wpisz klucz API Resend, nadawcę z domeny zweryfikowanej w Resend i adres docelowy. `NEXT_PUBLIC_CONTACT_EMAIL` służy wyłącznie do wyświetlania danych kontaktowych na stronie. Po zmianie tego adresu przebuduj wersję produkcyjną.
 
-## Learn More
+Przed publikacją uzupełnij politykę prywatności o dane administratora i jego zasady przechowywania danych.
 
-To learn more about Next.js, take a look at the following resources:
+## Fotografie
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Zdjęcia z [Pexels](https://www.pexels.com/license/) są ilustracjami fikcyjnych projektów i zespołu. Pliki znajdują się w `public/images/`. Karty projektów łączą fotografie w tematyczne sekwencje referencyjne, a podpisy galerii odsyłają do oryginałów.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Dom w lesie — [elewacja](https://www.pexels.com/photo/7598374/), [widok boczny](https://www.pexels.com/photo/7598375/), [drewno](https://www.pexels.com/photo/7587825/), [las](https://www.pexels.com/photo/11516766/).
+- Apartament 04 — [salon](https://www.pexels.com/photo/7166945/), [przedpokój](https://www.pexels.com/photo/6312073/), [strefa dzienna](https://www.pexels.com/photo/6890397/).
+- Pawilon M — [elewacja i zdjęcie główne](https://www.pexels.com/photo/11312129/), [beton i szkło](https://www.pexels.com/photo/21415155/), [rytm elewacji](https://www.pexels.com/photo/3038740/), [przeszklenia](https://www.pexels.com/photo/17660884/), [detal](https://www.pexels.com/photo/7078411/).
+- Villa S — [okładka](https://www.pexels.com/photo/38808615/), [wnętrze](https://www.pexels.com/photo/3747073/).
+- Studio 17 — [wnętrze](https://www.pexels.com/photo/6207946/), [światło na ścianie](https://www.pexels.com/photo/19049997/), [miejsce pracy](https://www.pexels.com/photo/30609234/), [strefa dzienna](https://www.pexels.com/photo/6636309/).
+- Atelier N — [okładka](https://www.pexels.com/photo/35879031/), [lada](https://www.pexels.com/photo/7565592/), [wnętrze](https://www.pexels.com/photo/29394569/).
+- Studio — [pracownia](https://www.pexels.com/photo/6614823/), [rysunki](https://www.pexels.com/photo/6285159/), portrety ilustracyjne [1](https://www.pexels.com/photo/5582589/) i [2](https://www.pexels.com/photo/3760532/).
